@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- OPTIMIZADO BY VGPH MODS :3 -->
+
+<TextureAtlas imagePath="NugRUN.png">
+	<SubTexture name="!NUGGETHELP0000" x="1.0" y="1.0" width="267.0" height="308.0" pivotX="177.5" pivotY="205.35" frameX="-4.0" frameY="-16.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0001" x="1.0" y="1.0" width="267.0" height="308.0" frameX="-4.0" frameY="-16.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0002" x="270.0" y="1.0" width="259.0" height="324.0" frameX="-12.0" frameY="0.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0003" x="270.0" y="1.0" width="259.0" height="324.0" frameX="-12.0" frameY="0.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0004" x="270.0" y="1.0" width="259.0" height="324.0" frameX="-12.0" frameY="0.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0005" x="531.0" y="1.0" width="266.0" height="319.0" frameX="-9.0" frameY="-5.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0006" x="531.0" y="1.0" width="266.0" height="319.0" frameX="-9.0" frameY="-5.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0007" x="531.0" y="1.0" width="266.0" height="319.0" frameX="-9.0" frameY="-5.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0008" x="799.0" y="1.0" width="274.0" height="314.0" frameX="-7.0" frameY="-10.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0009" x="799.0" y="1.0" width="274.0" height="314.0" frameX="-7.0" frameY="-10.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0010" x="1075.0" y="1.0" width="280.0" height="308.0" frameX="0.0" frameY="-16.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0011" x="1075.0" y="1.0" width="280.0" height="308.0" frameX="0.0" frameY="-16.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0012" x="1075.0" y="1.0" width="280.0" height="308.0" frameX="0.0" frameY="-16.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0013" x="1.0" y="327.0" width="276.0" height="311.0" frameX="-4.0" frameY="-13.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0014" x="1.0" y="327.0" width="276.0" height="311.0" frameX="-4.0" frameY="-13.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0015" x="1.0" y="327.0" width="276.0" height="311.0" frameX="-4.0" frameY="-13.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0016" x="1.0" y="327.0" width="276.0" height="311.0" frameX="-4.0" frameY="-13.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETHELP0017" x="1.0" y="327.0" width="276.0" height="311.0" frameX="-4.0" frameY="-13.0" frameWidth="280.0" frameHeight="324.0" />
+	<SubTexture name="!NUGGETRUN0000" x="279.0" y="327.0" width="395.0" height="316.0" pivotX="51.1" pivotY="0" frameX="0.0" frameY="0.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0001" x="279.0" y="327.0" width="395.0" height="316.0" frameX="0.0" frameY="0.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0002" x="279.0" y="327.0" width="395.0" height="316.0" frameX="0.0" frameY="0.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0003" x="676.0" y="327.0" width="385.0" height="322.0" frameX="-11.0" frameY="-23.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0004" x="676.0" y="327.0" width="385.0" height="322.0" frameX="-11.0" frameY="-23.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0005" x="676.0" y="327.0" width="385.0" height="322.0" frameX="-11.0" frameY="-23.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0006" x="1063.0" y="327.0" width="269.0" height="292.0" frameX="-52.0" frameY="-122.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0007" x="1063.0" y="327.0" width="269.0" height="292.0" frameX="-52.0" frameY="-122.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0008" x="1.0" y="651.0" width="329.0" height="311.0" frameX="-35.0" frameY="-31.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0009" x="1.0" y="651.0" width="329.0" height="311.0" frameX="-35.0" frameY="-31.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0010" x="1.0" y="651.0" width="329.0" height="311.0" frameX="-35.0" frameY="-31.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0011" x="332.0" y="651.0" width="372.0" height="324.0" frameX="-24.0" frameY="-32.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0012" x="332.0" y="651.0" width="372.0" height="324.0" frameX="-24.0" frameY="-32.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0013" x="332.0" y="651.0" width="372.0" height="324.0" frameX="-24.0" frameY="-32.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0014" x="707.0" y="651.0" width="242.0" height="301.0" frameX="-52.0" frameY="-109.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETRUN0015" x="707.0" y="651.0" width="242.0" height="301.0" frameX="-52.0" frameY="-109.0" frameWidth="396.0" frameHeight="414.0" />
+	<SubTexture name="!NUGGETWHAT0000" x="951.0" y="651.0" width="252.0" height="330.0" pivotX="174.8" pivotY="209.25" frameX="-14.0" frameY="-5.0" frameWidth="273.0" frameHeight="335.0" />
+	<SubTexture name="!NUGGETWHAT0001" x="951.0" y="651.0" width="252.0" height="330.0" frameX="-14.0" frameY="-5.0" frameWidth="273.0" frameHeight="335.0" />
+	<SubTexture name="!NUGGETWHAT0002" x="1205.0" y="651.0" width="273.0" height="334.0" frameX="0.0" frameY="0.0" frameWidth="273.0" frameHeight="335.0" />
+	<SubTexture name="!NUGGETWHAT0003" x="1205.0" y="651.0" width="273.0" height="334.0" frameX="0.0" frameY="0.0" frameWidth="273.0" frameHeight="335.0" />
+	<SubTexture name="!NUGGETWHAT0004" x="1.0" y="987.0" width="267.0" height="329.0" frameX="-7.0" frameY="-5.0" frameWidth="273.0" frameHeight="335.0" />
+	<SubTexture name="!NUGGETWHAT0005" x="1.0" y="987.0" width="267.0" height="329.0" frameX="-7.0" frameY="-5.0" frameWidth="273.0" frameHeight="335.0" />
+	<SubTexture name="!NUGGETWHAT0006" x="1.0" y="987.0" width="267.0" height="329.0" frameX="-7.0" frameY="-5.0" frameWidth="273.0" frameHeight="335.0" />
+	<SubTexture name="!NUGGETWHAT0007" x="1.0" y="987.0" width="267.0" height="329.0" frameX="-7.0" frameY="-5.0" frameWidth="273.0" frameHeight="335.0" />
+	<SubTexture name="!NUGGETWHAT0008" x="1.0" y="987.0" width="267.0" height="329.0" frameX="-7.0" frameY="-5.0" frameWidth="273.0" frameHeight="335.0" />
+	<SubTexture name="!NUGGETslid0000" x="270.0" y="987.0" width="334.0" height="324.0" pivotX="212.35" pivotY="204.4" frameX="0.0" frameY="-4.0" frameWidth="340.0" frameHeight="328.0" />
+	<SubTexture name="!NUGGETslid0001" x="270.0" y="987.0" width="334.0" height="324.0" frameX="0.0" frameY="-4.0" frameWidth="340.0" frameHeight="328.0" />
+	<SubTexture name="!NUGGETslid0002" x="606.0" y="987.0" width="340.0" height="327.0" frameX="0.0" frameY="0.0" frameWidth="340.0" frameHeight="328.0" />
+	<SubTexture name="!NUGGETslid0003" x="606.0" y="987.0" width="340.0" height="327.0" frameX="0.0" frameY="0.0" frameWidth="340.0" frameHeight="328.0" />
+</TextureAtlas>

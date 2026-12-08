@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- OPTIMIZADO BY VGPH MODS :3 -->
+
+<TextureAtlas imagePath="NugMDP.png">
+	<SubTexture name="idle 0000" x="605" y="0" width="195" height="268" frameX="-50" frameY="-16" frameWidth="345" frameHeight="287" />
+	<SubTexture name="idle 0001" x="605" y="0" width="195" height="268" frameX="-50" frameY="-16" frameWidth="345" frameHeight="287" />
+	<SubTexture name="idle 0002" x="800" y="0" width="195" height="263" frameX="-46" frameY="-21" frameWidth="345" frameHeight="287" />
+	<SubTexture name="idle 0003" x="800" y="0" width="195" height="263" frameX="-46" frameY="-21" frameWidth="345" frameHeight="287" />
+	<SubTexture name="idle 0004" x="800" y="0" width="195" height="263" frameX="-46" frameY="-21" frameWidth="345" frameHeight="287" />
+	<SubTexture name="left 0000" x="210" y="0" width="199" height="267" frameX="-61" frameY="-17" frameWidth="345" frameHeight="287" />
+	<SubTexture name="left 0001" x="210" y="267" width="198" height="265" frameX="-60" frameY="-19" frameWidth="345" frameHeight="287" />
+	<SubTexture name="right 0000" x="0" y="0" width="210" height="257" frameX="-11" frameY="-29" frameWidth="345" frameHeight="287" />
+	<SubTexture name="right 0001" x="0" y="536" width="202" height="257" frameX="-19" frameY="-29" frameWidth="345" frameHeight="287" />
+	<SubTexture name="up 0000" x="0" y="257" width="193" height="279" frameX="-38" frameY="-5" frameWidth="345" frameHeight="287" />
+	<SubTexture name="up 0001" x="410" y="0" width="195" height="272" frameX="-37" frameY="-12" frameWidth="345" frameHeight="287" />
+	<SubTexture name="down 0000" x="800" y="507" width="193" height="243" frameX="-34" frameY="-41" frameWidth="345" frameHeight="287" />
+	<SubTexture name="down 0001" x="800" y="263" width="193" height="244" frameX="-39" frameY="-39" frameWidth="345" frameHeight="287" />
+</TextureAtlas>

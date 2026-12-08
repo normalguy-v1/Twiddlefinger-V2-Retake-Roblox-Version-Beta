@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- OPTIMIZADO BY VGPH MODS :3 -->
+
+<TextureAtlas imagePath="jax.png">
+<SubTexture name="jax idle0000" x="608.0" y="0.0" width="303.0" height="394.0" frameX="-66.0" frameY="-76.0" frameWidth="512.0" frameHeight="512.0" />
+<SubTexture name="jax idle0001" x="308.0" y="473.0" width="302.0" height="392.0" frameX="-63.0" frameY="-73.0" frameWidth="512.0" frameHeight="512.0" />
+<SubTexture name="jax idle0002" x="0.0" y="473.0" width="308.0" height="393.0" frameX="-52.0" frameY="-72.0" frameWidth="512.0" frameHeight="512.0" />
+<SubTexture name="jax thankyouforlickingthosecookiecrumbsoffmystomachlastnightalan0000" x="610.0" y="473.0" width="177.0" height="364.0" frameX="-168.0" frameY="-85.0" frameWidth="512.0" frameHeight="512.0" />
+<SubTexture name="jax singDOWN0000" x="1295.0" y="0.0" width="350.0" height="294.0" frameX="-79.0" frameY="-176.0" frameWidth="512.0" frameHeight="512.0" />
+<SubTexture name="jax singDOWN0001" x="701.0" y="868.0" width="348.0" height="300.0" frameX="-74.0" frameY="-168.0" frameWidth="512.0" frameHeight="512.0" />
+<SubTexture name="jax singLEFT0000" x="356.0" y="868.0" width="344.0" height="364.0" frameX="-1.0" frameY="-110.0" frameWidth="512.0" frameHeight="512.0" />
+<SubTexture name="jax singLEFT0001" x="0.0" y="868.0" width="356.0" height="376.0" frameX="-2.0" frameY="-100.0" frameWidth="512.0" frameHeight="512.0" />
+<SubTexture name="jax singRIGHT0000" x="912.0" y="391.0" width="377.0" height="388.0" frameX="-124.0" frameY="-81.0" frameWidth="512.0" frameHeight="512.0" />
+<SubTexture name="jax singRIGHT0001" x="912.0" y="0.0" width="383.0" height="391.0" frameX="-116.0" frameY="-74.0" frameWidth="512.0" frameHeight="512.0" />
+<SubTexture name="jax singUP0000" x="0.0" y="0.0" width="314.0" height="473.0" frameX="-40.0" frameY="-4.0" frameWidth="512.0" frameHeight="512.0" />
+<SubTexture name="jax singUP0001" x="314.0" y="0.0" width="293.0" height="465.0" frameX="-67.0" frameY="-10.0" frameWidth="512.0" frameHeight="512.0" />
+</TextureAtlas>
